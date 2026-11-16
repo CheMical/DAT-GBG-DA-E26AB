@@ -20,8 +20,10 @@ I skal arbejde tæt sammen i fire uger. Gør jer klart fra start, hvad I forvent
 **før** det bliver et problem.
 
 Brug [Team Canvas](https://theteamcanvas.com/) (se den
-[korte introvideo](https://www.youtube.com/watch?v=EiAuIPCHNf0)). Udfyld den fulde udgave, ikke
-"Lite". Brug især tid på:
+[korte introvideo](https://www.youtube.com/watch?v=EiAuIPCHNf0)). Udfyld basic-udgaven og brug den
+anførte tid (30-45 minutter) ved at følge 
+[faciliterings-guiden](https://helloalexivanov.medium.com/5f9c26d4be39) for få det gjort ordentligt.
+Brug især tid på:
 
 * **Mål:** Hvad vil I have ud af projektet, som gruppe og hver for sig? Er målet at bestå, eller
   at lave udvidelser?
